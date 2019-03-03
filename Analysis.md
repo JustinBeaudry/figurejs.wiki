@@ -11,9 +11,10 @@
     - How performant is it?
     - Does performance matter?
 
-<small>Add additional questions that should be asked.</small>
+<small><i>TODO:  Add additional questions that should be asked.</i></small>
 
 ### Prior Art
+<hr/>
 #### [LinkedIn Dust][linkedin-dust]
 #### [Dust][dust]
 #### [Handlebars][handlebars]
