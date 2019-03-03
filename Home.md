@@ -10,11 +10,13 @@
     <li>
       <h3>
         <a href="https://github.com/JustinBeaudry/figurejs/wiki/Overview-&-Goals">Overview & Goals</a>
+        <p>Provides summary and goals for the project.</p>
       <h3>
     </li>
     <li>
       <h3>
         <a href="https://github.com/JustinBeaudry/figurejs/wiki/Analysis">Analysis</a>
+        <p>Analysis of prior art and requirements.</p>
       <h3>
     </li>
   </ul>
