@@ -1,6 +1,16 @@
-# FigureJS Wiki
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JustinBeaudry/figurejs/master/logo.png">
+</p>
 
-## Table of Contents
-- [Overview & Goals][1]
-
-[1]: https://github.com/JustinBeaudry/figurejs/wiki/Overview-&-Goals
+<p align="center">
+  <h2 align="center">
+    Table of Contents 
+  </h2>
+  <ul>
+    <li>
+      <h3>
+        <a href="https://github.com/JustinBeaudry/figurejs/wiki/Overview-&-Goals">Overview & Goals</a>
+      <h3>
+    </li>
+  </ul>
+</p>
