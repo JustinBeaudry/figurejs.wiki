@@ -12,5 +12,10 @@
         <a href="https://github.com/JustinBeaudry/figurejs/wiki/Overview-&-Goals">Overview & Goals</a>
       <h3>
     </li>
+    <li>
+      <h3>
+        <a href="https://github.com/JustinBeaudry/figurejs/wiki/Analysis">Analysis</a>
+      <h3>
+    </li>
   </ul>
 </p>
