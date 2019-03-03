@@ -1,0 +1,12 @@
+## Analysis Goals
+- Prior Art
+  - syntax
+    - What is the learning curve?
+    - How expressive is it?
+    - Logic or Logicless?
+    - Extendable?
+    - What does the community have to say about it?
+  - compiler
+    - How easy is it to use?
+    - How performant is it?
+    - Does performance matter?
