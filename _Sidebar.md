@@ -1,3 +1,3 @@
-# Discussions
-To join the discussion visit the discord server
-https://discord.gg/3Eag4ZQ
+[Join the discussion on Discord][1]
+
+[1]: https://discord.gg/3Eag4ZQ
