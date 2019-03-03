@@ -1,9 +1,7 @@
-# Overview & Goals
-
 ## Overview
 FigureJS is a Pre-Alpha templating language heavily inspired by Dust.
 
-# Goals
+## Goals
 - modernize
   - ES6 support (Map, Set, async/await)
 - simplify the grammar and syntax
