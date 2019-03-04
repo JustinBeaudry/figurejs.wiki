@@ -15,7 +15,7 @@
     </li>
     <li>
       <h3>
-        <a href="https://github.com/JustinBeaudry/figurejs/wiki/Analysis">Analysis</a>
+        <a href="https://github.com/JustinBeaudry/figurejs/wiki/Analysis">Requirements Analysis</a>
         <p>Analysis of prior art and requirements.</p>
       <h3>
     </li>
