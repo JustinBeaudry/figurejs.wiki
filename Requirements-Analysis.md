@@ -15,8 +15,8 @@
     - grammar should be consistent
       - use the same terms for all entities
     - provide a thorough description of the syntax
-    - provide a thorough description of the API surface
-    - provide a thorough description of the CLI
+    - provide a detailed description of the API surface
+    - submit a comprehensive report of the CLI
     - should be a reference for developers when using the language
     - provide examples in the docs or somewhere else?
       - collapsed by default?
@@ -49,7 +49,11 @@
 
 ### Requirements
 #### Lexer/Parser/Compiler
-- [Antlr][antlr]
+
+After reviewing the parser/lexer generators, I have decided on [Antlr][antlr] as it's syntax is very
+expressive, easy-to-read, has lots of tooling for debugging and has the most documentation of the bunch.
+
+- [Antlr][antlr] ✔️
   - Java
   - lots of build target
   - complex
