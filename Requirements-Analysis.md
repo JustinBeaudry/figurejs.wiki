@@ -76,10 +76,6 @@ Other Lexer/Parsers that generate compilers:
   - [VCS][mustache-vcs] (javascript implementation)
 - [Jinja][jinja]
   - [VCS][jinja-vcs]
-- [Laravel Blade][blade]
-  - [VCS][blade-vcs]
-- [Hugo (Go Templates)][hugo]
-  - [VCS][hugo-vcs]
 - [Template Toolkit][tmpl-toolkit]
   - [VCS][tmpl-toolkit-vcs]
 
@@ -103,9 +99,5 @@ Other Lexer/Parsers that generate compilers:
 [mustache-vcs]: https://github.com/janl/mustache.js
 [jinja]: http://jinja.pocoo.org
 [jinja-vcs]: https://github.com/pallets/jinja
-[blade]: https://laravel.com/docs/5.8/blade
-[blade-vcs]: https://github.com/duncan3dc/blade
-[hugo]: https://gohugo.io/templates/introduction
-[hugo-vcs]: https://github.com/gohugoio/hugo
 [tmpl-toolkit]: http://template-toolkit.org
 [tmpl-toolkit-vcs]: http://template-toolkit.org/download/index.html
