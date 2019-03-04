@@ -49,10 +49,6 @@
 
 ### Requirements
 #### Lexer/Parser/Compiler
-Currently targeting [NearleyJS][nearley]. NearleyJS is hosted on [GitHub][nearley-vcs].
-The other target I've been contemplating is [Antlr][antlr]. Antlr is much more complex and would limit compiler contributors to those that have Java knowledge. However, it can [build too many different build targets][antlr-targets].
-
-Other Lexer/Parsers that generate compilers:
 - [Antlr][antlr]
   - Java
   - lots of build target
