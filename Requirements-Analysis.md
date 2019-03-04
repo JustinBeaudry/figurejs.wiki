@@ -51,7 +51,7 @@
 #### Lexer/Parser/Compiler
 Currently targeting [Antlr4][antlr] (Java).
 
-Antlr4 is very powerful, but has a easily readable grammar structure, AND has the added benefit of targeting additional platforms for the compiler.
+Antlr4 is very powerful and might be overkill, but has a easily readable grammar structure, AND has the added benefit of targeting additional platforms for the compiler.
 
 Other Lexer/Parsers that generate compilers:
 - [Parboiled][parboiled]
