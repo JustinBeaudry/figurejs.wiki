@@ -49,19 +49,23 @@
 
 ### Requirements
 #### Lexer/Parser/Compiler
-Currently targeting [Antlr4][antlr] (Java).
-
-Antlr4 is very powerful and might be overkill, but has a easily readable grammar structure, AND has the added benefit of targeting additional platforms for the compiler.
+Currently targeting [NearleyJS][nearley]. NearleyJS is hosted on [GitHub][nearley-vcs].
+The other target I've been contemplating is [Antlr][antlr]. Antlr is much more complex and would limit compiler contributors to those that have Java knowledge. However, it can [build too many different build targets][antlr-targets].
 
 Other Lexer/Parsers that generate compilers:
+- [Antlr][antlr]
+  - Java
+  - lots of build target
+  - complex
 - [Parboiled][parboiled]
   - Java or Scala
+  - lots of build target
 - [PegJS][pegjs]
   - Javascript
   - [VCS][pegjs-vcs]
 - [NearleyJS][nearley]
   - Javascript
-  - [VCS][nearley-vcs]
+  - 
 
 #### Templating
 - [LinkedIn Dust][li-dust]
@@ -81,6 +85,7 @@ Other Lexer/Parsers that generate compilers:
 
 [antlr-vcs]: https://github.com/antlr/antlr4
 [antlr]: https://www.antlr.org
+[antlr-targets]: https://github.com/antlr/antlr4/blob/master/doc/targets.md
 [nearley]: https://nearley.js.org
 [nearley-vcs]: https://github.com/kach/nearley
 [pegjs]: https://pegjs.org
